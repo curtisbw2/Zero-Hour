@@ -7,7 +7,16 @@
     "UVi_jgMySN4",
     "Ou4aYv4ZZJE",
     "ZvItOLPxfc8",
-    "kD7EFOYjj_U"
+    "kD7EFOYjj_U",
+    "0aeDRzhDB1w",
+    "HNGOUjp-v3w",
+    "sYAZfbfh6jE",
+    "5qzmBrh_494",
+    "C2uUuUAYpEE",
+    "vlYI9udMqr4",
+    "DOZS6QhdKPw",
+    "f6h_ZstkpmE",
+    "o3hlo72rMOc"
   ],
   "cards": [
     {
@@ -97,6 +106,83 @@
       "desc": "Benny Shaw of The Zero Hour Group ( sat down with Jeff Thompson, Chairman and CEO of Red Cat Holdings, on the third day of the AUSA Annual Meeting in Washington, D.C. (October 14, 2026), while Red Cat's Blue Ops team ran Variant 7 drone boat demos on the Potomac.",
       "uploadDate": "2026-11-02",
       "addedAt": "2026-11-02T16:02:12.598Z"
+    },
+    {
+      "videoId": "0aeDRzhDB1w",
+      "title": "CASEVAC by Clemson: A Rescue Vehicle That Can Drive Itself Back to Base",
+      "heading": "CASEVAC BY CLEMSON: A RESCUE VEHICLE THAT CAN DRIVE ITSELF BACK TO BASE",
+      "tag": "The Zero Hour Group",
+      "tagHref": "",
+      "meta": "Benny Shaw · Clemson University · Deep Orange",
+      "desc": "Graduate students at Clemson University started with a blank sheet of paper and a partnership with the U.S. Army. The result is the vehicle in this video, Deep Orange 16, built to improve CASEVAC, the emergency transport of wounded or ill personnel from a combat zone or hazardous environment.",
+      "uploadDate": "2026-12-16",
+      "addedAt": "2026-12-17T13:42:12.641Z"
+    },
+    {
+      "videoId": "HNGOUjp-v3w",
+      "title": "Making Every Boat at Sea Smarter | Hefring Marine CEO Karl Birgir Björnsson",
+      "heading": "MAKING EVERY BOAT AT SEA SMARTER | HEFRING MARINE CEO KARL BIRGIR BJÖRNSSON",
+      "tag": "The Zero Hour Group",
+      "tagHref": "",
+      "meta": "Benny Shaw · DIANA Mission Track · Hefring Marine",
+      "desc": "Benny Shaw of The Zero Hour Group ( was in Iceland on October 19, 2026 and stopped in at Hefring Marine in Reykjavík's Old Harbour to sit down with co-founder and CEO Karl Birgir Björnsson.",
+      "uploadDate": "2026-12-14",
+      "addedAt": "2026-12-17T13:42:12.644Z"
+    },
+    {
+      "videoId": "C2uUuUAYpEE",
+      "title": "Bavovna AI on Live 5 News: Benny Shaw and JT Paterson React | Sunday Night Live",
+      "heading": "BAVOVNA AI ON LIVE 5 NEWS: BENNY SHAW AND JT PATERSON REACT | SUNDAY NIGHT LIVE",
+      "tag": "The Zero Hour Group",
+      "tagHref": "",
+      "meta": "Bavovna AI · Benny Shaw · Charleston",
+      "desc": "Last night on ZHG's Sunday Night Live, Benny Shaw and JT Paterson showcase Live 5 News' coverage of Bavovna's recent Technology Demonstration.",
+      "uploadDate": "2026-12-07",
+      "addedAt": "2026-12-17T13:42:12.645Z"
+    },
+    {
+      "videoId": "vlYI9udMqr4",
+      "title": "The App Store for Drones: XTEND at AUSA 2026 | Roy Levy ($XTND)",
+      "heading": "THE APP STORE FOR DRONES: XTEND AT AUSA 2026 | ROY LEVY",
+      "tag": "XTEND · $XTND",
+      "tagHref": "",
+      "meta": "AUSA 2026 · AUSA Annual Meeting · AUSA2026",
+      "desc": "Benny Shaw of The Zero Hour Group ( visited XTEND's booth at AUSA in Washington, D.C. on October 14, 2026, the day after XTEND announced a $40.5 million order for 6,000 STRIKER systems under the Drone Dominance Program. Roy Levy, Vice President and General Manager of XTEND US, explains why the company went public on the NYSE in September.",
+      "uploadDate": "2026-11-25",
+      "addedAt": "2026-12-17T13:42:12.646Z"
+    },
+    {
+      "videoId": "DOZS6QhdKPw",
+      "title": "Bots Before Boots: Inside Roboteam's UGV Iron Wave | Roboteam Systems Engineer ($ONDS)",
+      "heading": "BOTS BEFORE BOOTS: INSIDE ROBOTEAM'S UGV IRON WAVE | ROBOTEAM SYSTEMS ENGINEER",
+      "tag": "Ondas Inc. · $ONDS",
+      "tagHref": "ondas.html#interviews",
+      "meta": "AUSA 2026 · AUSA2026 · BotsBeforeBoots",
+      "desc": "Benny Shaw of The Zero Hour Group ( was on the floor of the AUSA Annual Meeting in Washington, D.C. before it even opened to the public on October 14, 2026. Benny got an exclusive, first-of-its-kind walk-through of Roboteam's unmanned ground vehicles, explained and demonstrated by Ita Cohen, a Roboteam systems engineer. Roboteam and its cutting edge UGV’s have been part of Ondas since December 2025.",
+      "uploadDate": "2026-11-13",
+      "addedAt": "2026-12-17T13:42:12.656Z"
+    },
+    {
+      "videoId": "f6h_ZstkpmE",
+      "title": "\"Send Them Through the Woods on 50 Robot Dogs\" | Exyn CEO & COO Ben Williams ($EXYN)",
+      "heading": "\"SEND THEM THROUGH THE WOODS ON 50 ROBOT DOGS\" | EXYN CEO & COO BEN WILLIAMS",
+      "tag": "Exyn Technologies · $EXYN",
+      "tagHref": "",
+      "meta": "Ben Williams · Benny Shaw · Hesai",
+      "desc": "Part two of our sit-down with Exyn Technologies (Nasdaq: EXYN) CEO/COO Ben Williams. Benny Shaw and JT Paterson from The Zero Hour Group, joined by Jeff Gabel and World Media White House Bureau Chief Kate Jones, get into where Exyn's autonomy goes next and how the business makes money from it.",
+      "uploadDate": "2026-11-09",
+      "addedAt": "2026-12-17T13:42:12.657Z"
+    },
+    {
+      "videoId": "o3hlo72rMOc",
+      "title": "HP Is 3D Printing Drones That Snap Together Like Legos | HP Unmanned Systems Lead Douglas Nicklin",
+      "heading": "HP IS 3D PRINTING DRONES THAT SNAP TOGETHER LIKE LEGOS | HP UNMANNED SYSTEMS LEAD DOUGLAS NICKLIN",
+      "tag": "The Zero Hour Group",
+      "tagHref": "",
+      "meta": "3D Printing · 3Dprinting · Commercial UAV Expo",
+      "desc": "Benny Shaw of The Zero Hour Group ( finds a name he did not expect on the floor of Commercial UAV Expo 2026 in Las Vegas: HP. Douglas Nicklin, unmanned systems lead for HP Additive Manufacturing, explains why the company's Multi Jet Fusion 3D printers have become a way to build drone airframes. His case is speed: new designs can be printed and tested quickly without need for expensive injection molding processes.",
+      "uploadDate": "2026-11-06",
+      "addedAt": "2026-12-17T13:42:12.657Z"
     }
   ]
 }
