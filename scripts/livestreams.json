@@ -1036,5 +1036,15 @@
     "desc": "Full livestream recording from The Zero Hour Group.",
     "thumb": "https://i.ytimg.com/vi/PlD8R23OE-s/maxresdefault.jpg",
     "auto": true
+  },
+  {
+    "videoId": "NwMy9W_c6gQ",
+    "title": "Zero Hour Today: Google Gemini Hacked? Cybersecurity on the move",
+    "published": "2026-12-30T16:02:55Z",
+    "kind": "stream",
+    "tag": "Zero Hour Today · Market Recap",
+    "desc": "Full livestream recording from The Zero Hour Group.",
+    "thumb": "https://i.ytimg.com/vi/NwMy9W_c6gQ/maxresdefault.jpg",
+    "auto": true
   }
 ]
